@@ -10,13 +10,13 @@ This project uses two methods to compare them:
 
 ---
 
-## [Interactive Web Demo](https://www.arekebyu.github.io/fluidsim)
+## [Interactive Web Demo](https://arekebyu.github.io/fno/)
 
 The demo has some configurations to demonstrate the performance of the Fourier Neural Operator:
-- A Side-by-Side Comparison to compare accuracy
+- A Side-by-Side Comparison to compare differences
 - Scalable meshes (32x32, 64x64, and 128x128) to demonstrate mesh invariance.
 - Error Heatmap to compare pointwise difference between the two solutions.
-
+I am currently looking into the cause behind why the fno itself decays into a sin(x) function appearance.
 ---
 
 ## Key Highlights
